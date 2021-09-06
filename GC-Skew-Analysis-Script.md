@@ -1,4 +1,3 @@
-# GC Skew Analysis Script
 ### C. Breuer (Formerly C. Merrikh) 9/2021
 
 ### Usage:
