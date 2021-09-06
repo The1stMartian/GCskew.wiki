@@ -19,6 +19,7 @@ The script calculates GC skew values using multiple calculations:
 1) A flat file with the original gene annotation data plus four columns, one for each of the various whole-gene GC skew values (all nucleotides, or only nucleotides in codon position 1, codon position 2, or codon position 3).
  
 Wiggle Files:
+
 2) Sliding window across the whole genome
 3) Whole gene:  all nucleotides
 4) Whole gene:  Codon position 1
