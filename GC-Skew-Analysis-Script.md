@@ -24,26 +24,27 @@ Wiggle Files:
 6) Whole gene:  Codon position 3
  
 ### Notes:
-     - For whole gene GC skew values, the value is relative to the <i>leading strand</i> of the replication fork.
-     - This is where ter information is used - nucleotide 1 of the fasta sequence is assumed to be part of the origin, and ter is given
-       by the user. Note: ori and ter coordinates can be looked up on the DoriC website: http://tubic.org/doric/public/index.php
-       (In cases where ori is <i>not</i> the first nucleotide, or very close, the genome sequence needs to be manually rotated.) 
-     - As a result, whole-gene GC skew values post-ter will have the opposite sign (-/+) as the value indicated by the sliding GC skew value which is <i>not</i> inverted post-ter.
-     - Discussion of script function and hyperparameter adjustment can be found at the bottom, and changed in the analyzeGCskew() function
+a) For whole gene GC skew values, the value is relative to the <i>leading strand</i> of the replication fork.
+b) This is where ter information is used - nucleotide 1 of the fasta sequence is assumed to be part of the origin, and ter is given
+by the user. Note: ori and ter coordinates can be looked up on the DoriC website: http://tubic.org/doric/public/index.php
+(In cases where ori is <i>not</i> the first nucleotide, or very close, the genome sequence needs to be manually rotated.) 
+c) As a result, whole-gene GC skew values post-ter will have the opposite sign (-/+) as the value indicated by the sliding GC skew value which is <i>not</i> inverted post-ter.
+d) Discussion of script function and hyperparameter adjustment can be found at the bottom, and changed in the analyzeGCskew() function
 
 ### Development/References:
 
 I developed this script as part of my investigations into the evolutionary history of gene inversions:
 
      Gene inversion potentiates bacterial evolvability and virulence
-     Christopher N Merrikh, Houra Merrikh
-     Nature Communications, Nov. 2018.
-     https://pubmed.ncbi.nlm.nih.gov/30405125/
+        Christopher N Merrikh, Houra Merrikh
+        Nature Communications, Nov. 2018.
+        https://pubmed.ncbi.nlm.nih.gov/30405125/
 
 I used the updated the script with the codon-specific calculations for a response to a matters arising paper that challenged our initial findings:
-      [Challenge](https://www.biorxiv.org/content/10.1101/2020.01.14.906818v1)
-      [Our Response](https://www.biorxiv.org/content/10.1101/2020.05.26.117366v2)
-      
+     [Challenge](https://www.biorxiv.org/content/10.1101/2020.01.14.906818v1)
+     [Our Response](https://www.biorxiv.org/content/10.1101/2020.05.26.117366v2)
+
+### Discussion
       Our analysis of the codon-specific GC skew values suggests that the replication fork and gene inversions, together, explain the vast majority of GC skew values in bacterial genomes. As a result, one can interpret negative GC skew values as an indication that a gene is in an atypical orientation as the result of an inversion event. 
       Rationale: Codon position 3 (CP3) nucleotides are highly mutable because they can often be changed without altering the encoded amino acid. Meanwhile, CP1 nucleotides are under strong selection because mutations usually change the amino acid. Therefore, we did a CP1 vs. CP3 based analysis. We hypothesized that if the  replication fork is the primary driver of the GC skew, CP3-based GC skew values should generally be positive with respect to the leading strand of the replication fork due to their general mutability. Indeed that is what our results showed. This argues against the hypothesis that sequence context and other forms of selection are major drivers of the GC skew. 
       Additionally, we hypothesized that all genes are capable of gaining a positive GC skew after millions of years of evolution, irrespective of the codon position in question. Therefore, negative GC skew values (over whole gene regions) should be caused exclusively (more or less) by recombination events that placed these positive-GC skew genes on the opposite strand relative to their typical orientation that was retained throughout millions of years of evolutionary history. If correct, then the negative GC skew should be well retained in CP1 nucleotides (due to selection on protein function) and less well retained in CP3 nucleotides (which can mutate without effect). Also, CP3-based GC skew values of inverted genes should always be roughly equal or <i>higher</i> than the skew of CP1 nucleotides. We predicted this based upon our fundamental assumption (supported with a variety of data) that normal DNA replication drives the GC skew in a positive direction, even after taking into account other influences. Thus, the initially negative GC skew of inverted genes should be increasingly positive, an effect that should be far more potent in CP3 nucleotides than CP1 nucleotides. This is exactly what we observed. 
