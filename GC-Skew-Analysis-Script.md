@@ -5,6 +5,8 @@ The GC skew analysis script is written in Python3 and has no dependencies.
 To execute the program, enter:
      > python GCS_v6.py
 
+![GC Skew Analysis Script](https://github.com/The1stMartian/GCskew/tree/main/Data/cmdLine.png)
+
 ### Function:
 The script calculates GC skew values using multiple calculations: 
      By gene:
@@ -22,7 +24,10 @@ Wiggle Files:
 4) Whole gene:  Codon position 1
 5) Whole gene:  Codon position 2
 6) Whole gene:  Codon position 3
- 
+
+Example output visualized in [MochiView](http://www.johnsonlab.ucsf.edu/mochi/)
+![GC skew data visualization](https://github.com/The1stMartian/GCskew/blob/main/Data/Mochi1.png)
+
 ### Notes:
 a) For whole gene GC skew values, the value is relative to the <i>leading strand</i> of the replication fork.
 b) This is where ter information is used - nucleotide 1 of the fasta sequence is assumed to be part of the origin, and ter is given
