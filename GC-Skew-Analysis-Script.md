@@ -45,9 +45,10 @@ I developed this script as part of my investigations into the evolutionary histo
         Nature Communications, Nov. 2018.
         https://pubmed.ncbi.nlm.nih.gov/30405125/
 
-I used the updated the script with the codon-specific calculations for a response to a matters arising paper that challenged our initial findings:
-     [Challenge](https://www.biorxiv.org/content/10.1101/2020.01.14.906818v1)
-     [Our Response](https://www.biorxiv.org/content/10.1101/2020.05.26.117366v2)
+I also used the updated the script with the codon-specific calculations for a response to a matters arising paper that challenged our initial findings:
+[Challenge](https://www.biorxiv.org/content/10.1101/2020.01.14.906818v1)
+
+[Our Response](https://www.biorxiv.org/content/10.1101/2020.05.26.117366v2)
 
 ### Discussion
 Our analysis of the codon-specific GC skew values suggests that the replication fork and gene inversions, together, explain the vast majority of GC skew values in bacterial genomes. As a result, one can interpret negative GC skew values as an indication that a gene is in an atypical orientation as the result of an inversion event. 
