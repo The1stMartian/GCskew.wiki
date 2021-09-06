@@ -5,7 +5,7 @@ The GC skew analysis script is written in Python3 and has no dependencies.
 To execute the program, enter:
      > python GCS_v6.py
 
-![GC Skew Analysis Script](https://github.com/The1stMartian/GCskew/tree/main/Data/cmdLine.png)
+![GC Skew Analysis Script](https://github.com/The1stMartian/GCskew/blob/main/Data/cmdLine.png)
 
 ### Function:
 The script calculates GC skew values using multiple calculations: 
